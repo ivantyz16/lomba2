@@ -1,0 +1,19 @@
+@import 'tailwindcss' source(none);
+
+@source '../views/errors';
+@source '../views/components/error-*.blade.php';
+
+@theme {
+    --color-canvas: #efece6;
+    --color-forest: #123a2a;
+    --color-leaf: #2f7d4e;
+    --color-sprout: #52b788;
+    --color-padi: #d9b65a;
+    --color-mint: #eef5ef;
+    --color-ink: #16271e;
+    --color-muted: #6b726e;
+    --color-line: #e6eae7;
+
+    --font-sans: 'DM Sans', system-ui, Arial, sans-serif;
+    --font-serif: 'Young Serif', Georgia, serif;
+}
